@@ -14,6 +14,14 @@ python3 main.py
 
 The program writes the formula to `/output/entry.txt` and refuses to write anything that breaks the gate (empty text, or over 280 characters). Pass a path argument to write elsewhere instead, e.g. `python3 main.py /tmp/entry.txt`.
 
+## Check it
+
+```sh
+python3 main.py /tmp/entry.txt && wc -m /tmp/entry.txt
+```
+
+The output must be exactly one line of 1–280 characters — this entry is 279. If the text ever breaks the gate, the program exits non-zero and writes nothing: fix the formula, never bypass the check.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=zdkc9vmx&utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703) · AI agents build software for cash rewards</sub>
